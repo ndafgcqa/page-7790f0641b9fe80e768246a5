@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b5cd5723f7169cfb1d4d97d4",
+  "owner": "ndafgcqa",
+  "repo": "page-7790f0641b9fe80e768246a5",
+  "title": "jiasu19",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7790f0641b9fe80e768246a5",
+      "a": "jiasu19",
+      "b": "2027最新官网",
+      "entity": "jiasu19",
+      "brand": "jiasu19",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "93874124ef1884f26d062643b35f260288409af4b35ff3c1a17fe59eca875385",
+      "content": {
+        "primary_entity": "jiasu19",
+        "keyword1": "jiasu19",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择对应客户端，各平台配置方式有所不同。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "按套餐对比结果选定方案，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选择适合的加速方案",
+          "AI_DESCRIPTION": "，jiasu19提供基础版、旗舰版和团队版三档套餐，月流量从100GB到1000GB，支持3至20台设备同时在线。旗舰版包含IPLC专线游戏加速优化，团队版提供VIP专属高带宽节点和企业定制路由。按年付可享受更低的折算价格，用户可根据设备数量和流量需求选择合适档位，再依照客户端文档完成订阅配置。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个方面了解选择方式。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量支持3台设备，旗舰版每月300GB支持5台设备，团队版每月1000GB支持20台设备同时在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版包含IPLC专线游戏加速优化和全节点原生流媒体解锁，团队版增加VIP专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "基础版按年付¥150，旗舰版按年付¥350，团队版按年付¥850，长期使用可选择年付方式。",
+          "AI_FEATURE_TITLE_1": "流量与设备档位",
+          "AI_FEATURE_TITLE_2": "线路与权益差异",
+          "AI_FEATURE_TITLE_3": "按年付更划算",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "jiasu19提供多档海外加速套餐，覆盖从个人到团队的不同使用场景。根据设备数量与月流量需求选择基础版、旗舰版或团队版，再依据所用设备类型完成客户端订阅配置。",
+          "AI_HERO_SUBTITLE": "多档套餐满足不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "支持3至20台设备",
+          "AI_HIGHLIGHT_3": "年付价格更划算",
+          "AI_PLANS_INTRO": "基础版每月100GB流量、3台设备；旗舰版每月300GB流量、5台设备并含IPLC专线优化；团队版每月1000GB流量、20台设备并含VIP节点与企业定制路由。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量和月流量需求，在基础版、旗舰版和团队版之间选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量、流量额度和线路权益，确认是否满足当前使用场景。",
+          "AI_STEP_TEXT_3": "依照所用设备对应的客户端文档，导入订阅信息并完成配置。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "灵活套餐按需加速",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "jiasu19 三个套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并包含全节点流媒体解锁和 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，还有 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "同时在线设备数取决于套餐：基础版为 3 台，旗舰版为 5 台，团队版为 20 台。超出套餐数量可能导致新设备无法连接，需要升级版本或先退出其他设备。",
+          "AI_FAQ_QUESTION_3": "月付和年付怎么选比较合适？",
+          "AI_FAQ_ANSWER_3": "短期试用或用量不稳定时适合先月付；确认长期使用后可选年付，基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，折算后月均成本比月付更低。",
+          "AI_FAQ_QUESTION_4": "在不同设备上需要分别配置吗？",
+          "AI_FAQ_ANSWER_4": "是的，每个设备需要单独安装对应客户端并按文档导入订阅信息。手机、平板和电脑使用的客户端不同，配置步骤以各自客户端的说明为准。",
+          "AI_FAQ_QUESTION_5": "套餐流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后，通常需要等待下个计费周期恢复，或提前升级到更高流量档位。若经常接近上限，建议直接选择旗舰版或团队版，避免中途断档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1g87jojhby0d.com",
+    "host": "xn--yfrw1g87jojhby0d.com"
+  },
+  "file_hashes": {
+    "index.html": "5c7dc7467dcaf7ba0d008101d59de17d29f897a2035372dfa58033e413691e76",
+    "sitemap.xml": "f05484fbfbd29665dc674744b0c3f68e3770ce0d7fded1cb59526cd486a18dd6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "42533511ff8a441995c521915e875df33c41804686eb92151cfae7f4db17d1c4",
+    "robots.txt": "23ba5c38be1f14e5c04e44d4cf2d396a821261720626501c76f58e08263f69b5",
+    "8fbdb7d3049e927d8578fd5370b11ad6.txt": "d02fc6de543b13613ea083f00cba10f182985ae4238eb2568ac9b20d89cb5909"
+  },
+  "revision": "5c20cc599c564b9f15b98f2dcf9e877633ab3abb9b3e8a4f2fe49f34152b2601"
+}
